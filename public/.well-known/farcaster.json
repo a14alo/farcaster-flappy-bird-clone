@@ -1,0 +1,31 @@
+{
+  "miniapp": {
+    "version": "1",
+    "name": "Farcaster Flappy Bird",
+    "iconUrl": "https://usdozf7pplhxfvrl.public.blob.vercel-storage.com/thumbnail_95d31796-c2f7-4404-993d-1bff5ad89752-j6fx83ZBa1nx96STAWWLuUbTKg62oI",
+    "homeUrl": "https://establish-total-248.app.ohara.ai",
+    "imageUrl": "https://usdozf7pplhxfvrl.public.blob.vercel-storage.com/thumbnail_95d31796-c2f7-4404-993d-1bff5ad89752-j6fx83ZBa1nx96STAWWLuUbTKg62oI",
+    "buttonTitle": "Open with Ohara",
+    "splashImageUrl": "https://usdozf7pplhxfvrl.public.blob.vercel-storage.com/farcaster/splash_images/splash_image1.svg",
+    "splashBackgroundColor": "#ffffff",
+    "tags": [
+      "ohara",
+      "mini-app",
+      "base",
+      "farcaster"
+    ],
+    "primaryCategory": "entertainment",
+    "ogTitle": "Farcaster Flappy Bird",
+    "ogImageUrl": "https://usdozf7pplhxfvrl.public.blob.vercel-storage.com/thumbnail_95d31796-c2f7-4404-993d-1bff5ad89752-j6fx83ZBa1nx96STAWWLuUbTKg62oI"
+  },
+  "baseBuilder": {
+    "allowedAddresses": [
+      ""
+    ]
+  },
+  "accountAssociation": {
+    "header": "eyJmaWQiOjQ1MTE5MSwidHlwZSI6ImF1dGgiLCJrZXkiOiIweDZmNDBDRWY3NTc0QkQzODI1MzYwNjhEYmVCMmQ1QjU2MjhiZEZhQTYifQ",
+    "payload": "eyJkb21haW4iOiJlc3RhYmxpc2gtdG90YWwtMjQ4LmFwcC5vaGFyYS5haSJ9",
+    "signature": "MXi3Oh3nHqolIBUQYSZzSUHNH+sQg1LFUv450E3MZbhjtcdcaitD2GI4Lw441dt42QirsvWGgF51plq5CBS8/Rs="
+  }
+}
